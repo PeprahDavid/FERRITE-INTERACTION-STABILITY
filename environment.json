@@ -1,0 +1,9 @@
+{
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+  "dataset_sha256": "d843d4018db7dbdb763af87a7fc16a629eb7386e49d25b7c947e623a5be27ea1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "scikit-learn": "1.5.1",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.2"
+}
